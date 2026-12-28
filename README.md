@@ -40,3 +40,19 @@ During initial execution of `server.bat`, Windows referenced a stale system `JAV
   ```cmd
   set JAVA_HOME=C:\IBM\wlp\java\java
 
+  ### 4. Verify Server Endpoint
+1. Opened **`http://localhost:9080/`** in Chrome.
+2. Confirmed the **Welcome to Liberty — WebSphere Liberty 26.0.0.11** landing page loaded cleanly.
+
+---
+
+## Essential WebSphere Liberty Administration Commands
+
+```cmd
+# Start / Stop / Restart Server
+server.bat start defaultServer
+server.bat stop defaultServer
+server.bat restart defaultServer
+
+
+
